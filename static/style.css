@@ -1,0 +1,18 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f6f8fb}
+.topbar{background:linear-gradient(90deg,#2b6cb0,#81e6d9);color:#fff;padding:12px}
+.topbar a{color:#fff;text-decoration:none;font-weight:700}
+.container{max-width:1000px;margin:20px auto;padding:10px}
+.cards{display:flex;gap:20px;justify-content:center}
+.card{padding:20px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.08);width:280px;text-align:center}
+.admin-card{background:#fff}
+.emp-card{background:#fff}
+.btn{display:inline-block;padding:8px 12px;border-radius:6px;background:#2b6cb0;color:#fff;text-decoration:none;margin-top:10px;border:none;cursor:pointer}
+.form label{display:block;margin-top:10px}
+.form input,.form select{width:100%;padding:8px;border:1px solid #ddd;border-radius:4px}
+.table{width:100%;border-collapse:collapse;margin-top:15px}
+.table th,.table td{border:1px solid #e6eef6;padding:8px;text-align:left}
+.content h1,.content h2{color:#1a365d}
+.flash.success{background:#e6fffa;padding:8px;border-left:4px solid #38a169;margin-bottom:10px}
+.flash.danger{background:#fff5f5;padding:8px;border-left:4px solid #e53e3e;margin-bottom:10px}
+.footer{text-align:center;padding:12px;color:#444;margin-top:30px;font-size:14px}
+.form-inline{display:flex;gap:8px;align-items:center;flex-wrap:wrap}

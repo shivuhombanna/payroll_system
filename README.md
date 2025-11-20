@@ -1,2 +1,1 @@
-# payroll_system
-employee management system
+# Payroll System v2\n\nRun: pip install flask werkzeug\npython app.py\n\nDefault admin: admin / admin123\n

@@ -1,0 +1,11 @@
+
+{% extends 'base.html' %}
+{% block body %}
+<h2>Payroll Reports</h2>
+<table class="table">
+  <tr><th>Year</th><th>Month</th><th>Payroll Count</th><th>Total Net Paid</th></tr>
+  {% for r in rows %}
+    <tr><td>{{ r['year'] }}</td><td>{{ r['month'] }}</td><td>{{ r['count'] }}</td><td>{{ r['total_net'] }}</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,28 @@
+
+{% extends 'base.html' %}
+{% block body %}
+<h2>Admin Dashboard</h2>
+<a class="btn" href="{{ url_for('add_employee') }}">Add Employee</a>
+<a class="btn" href="{{ url_for('reports') }}">Payroll Reports</a>
+<table class="table">
+  <tr><th>Emp ID</th><th>Name</th><th>Dept</th><th>Basic</th><th>HRA</th><th>DA</th><th>Allowance</th><th>PF</th><th>Tax</th><th>Actions</th></tr>
+  {% for e in employees %}
+  <tr>
+    <td>{{ e['emp_id'] }}</td>
+    <td>{{ e['name'] }}</td>
+    <td>{{ e['department'] }}</td>
+    <td>{{ e['basic'] }}</td>
+    <td>{{ e['hra'] }}</td>
+    <td>{{ e['da'] }}</td>
+    <td>{{ e['allowance'] }}</td>
+    <td>{{ e['pf'] }}</td>
+    <td>{{ e['tax'] }}</td>
+    <td>
+      <a href="{{ url_for('edit_employee', id=e['id']) }}">Edit</a> |
+      <a href="{{ url_for('delete_employee', id=e['id']) }}">Delete</a> |
+      <a href="{{ url_for('generate_payroll', emp_id=e['id']) }}">Generate Payroll</a>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

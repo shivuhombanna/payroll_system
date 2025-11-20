@@ -1,0 +1,11 @@
+
+{% extends 'base.html' %}
+{% block body %}
+<h2>Your Profile</h2>
+<form method="post" class="form">
+  <label>Name</label><input name="name" value="{{ emp['name'] }}" disabled>
+  <label>Email</label><input name="email" value="{{ emp['email'] }}">
+  <label>Phone</label><input name="phone" value="{{ emp['phone'] }}">
+  <button class="btn" type="submit">Save</button>
+</form>
+{% endblock %}

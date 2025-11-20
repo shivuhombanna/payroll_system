@@ -1,0 +1,131 @@
+{% extends 'base.html' %}
+{% block body %}
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, sans-serif;
+        background: #f2f5f9;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        margin-top: 30px;
+        text-align: center;
+        font-size: 38px;
+        color: #1e3a8a;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .cards {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 50px;
+        flex-wrap: wrap;
+        padding-bottom: 60px;
+    }
+
+    .card {
+        background: #ffffff;
+        width: 320px;
+        padding: 30px;
+        border-radius: 14px;
+        text-align: center;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+        transition: 0.3s ease;
+        border-top: 6px solid transparent;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+    }
+
+    .admin-card {
+        border-top-color: #3b82f6;
+    }
+
+    .emp-card {
+        border-top-color: #34d399;
+    }
+
+    .card i {
+        font-size: 60px;
+        margin-bottom: 15px;
+    }
+
+    .admin-card i {
+        color: #2563eb;
+    }
+
+    .emp-card i {
+        color: #059669;
+    }
+
+    .card h3 {
+        font-size: 26px;
+        margin-bottom: 10px;
+        color: #111827;
+        font-weight: 700;
+    }
+
+    .card p {
+        font-size: 15px;
+        color: #4b5563;
+        margin-bottom: 25px;
+        line-height: 1.5;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #1e40af;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 600;
+        transition: 0.2s;
+    }
+
+    .btn:hover {
+        background: #1e3a8a;
+    }
+
+    @media (max-width: 768px) {
+        .cards {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+
+<h1>Payroll System</h1>
+
+<div class="cards">
+
+    <!-- Admin Card -->
+    <div class="card admin-card">
+        <i class="fas fa-user-shield"></i>
+        <h3>Admin Login</h3>
+        <p>Access admin module to manage employee records, payroll and system settings.</p>
+        <a class="btn" href="{{ url_for('admin_login') }}">Admin Login</a>
+    </div>
+
+    <!-- Employee Card -->
+    <div class="card emp-card">
+        <i class="fas fa-user"></i>
+        <h3>Employee Login</h3>
+        <p>Employees can view profiles, mark attendance, view salary details and download payslips.</p>
+        <a class="btn" href="{{ url_for('employee_login') }}">Employee Login</a>
+    </div>
+
+</div>
+
+{% endblock %}

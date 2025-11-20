@@ -1,0 +1,17 @@
+
+{% extends 'base.html' %}
+{% block body %}
+<h2>Generate Payroll - {{ emp['name'] }}</h2>
+<form method="post" class="form">
+  <label>Year</label><input name="year" type="number" value="{{ today.year }}" required>
+  <label>Month (1-12)</label><input name="month" type="number" value="{{ today.month }}" required>
+  <label>Basic</label><input name="basic" type="number" step="0.01" value="{{ emp['basic'] }}">
+  <label>HRA</label><input name="hra" type="number" step="0.01" value="{{ emp['hra'] }}">
+  <label>DA</label><input name="da" type="number" step="0.01" value="{{ emp['da'] }}">
+  <label>Allowance</label><input name="allowance" type="number" step="0.01" value="{{ emp['allowance'] }}">
+  <label>Deductions</label><input name="deductions" type="number" step="0.01" value="{{ emp['deductions'] }}">
+  <label>PF</label><input name="pf" type="number" step="0.01" value="{{ emp['pf'] }}">
+  <label>Tax</label><input name="tax" type="number" step="0.01" value="{{ emp['tax'] }}">
+  <button class="btn" type="submit">Generate</button>
+</form>
+{% endblock %}
